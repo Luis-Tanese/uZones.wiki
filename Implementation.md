@@ -8,7 +8,7 @@ To trigger actions when a player enters or exits a zone, use the following event
 
 ```c#
 event onPlayerPositionUpdated(player) {
-    if (player.getData("zone") == zoneName) {
+    if (player.getData("zone").contains(zoneName) { // If the player has the zoneName in the data execute; It returns a bool
         // Custom logic here
     }
 }
