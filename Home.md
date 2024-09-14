@@ -53,7 +53,7 @@ Here is an example of a zone with three nodes and a flag:
 [
     {
         "zoneName": "ExampleZone",
-        "isReady: true,
+        "isReady": true,
         "nodes": [
             { 
                 "x": 100, 
