@@ -6,7 +6,7 @@ uZones.manage – Allows the execution of `/uzones`.
 
 ## Command List
 
-### Zone and Node Management
+### Zone, Node and Flag Management
 
 `/uzones add <zone/node/flag> <zoneName> [flag/flagPack]`
 
@@ -19,6 +19,10 @@ Removes a zone, node, or flag. If removing a node, specify the node number.
 `/uzones replace <zone/node> <zoneName> [newZoneName/nodeNumber]`
 
 Replaces a zone name or node.
+
+`/uzones json refresh`
+
+Refreshes the script's json file if you made any direct changes to it, tho everything can be handled through commands
 
 ### Visualization and Teleportation
 
