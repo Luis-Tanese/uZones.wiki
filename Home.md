@@ -2,6 +2,8 @@
 
 **uZones** is an extended zoning script that allows users to manage zones and nodes using a JSON configuration. The script is designed to support commands that enable adding, removing, and teleporting to nodes, as well as visualizing zones in-game. You can create zones of any shape or size, from squares to complex shapes like unicorns. It requires at least three nodes to define a zone.
 
+!!Currently this wiki is available for version 1.2.0!!
+
 **Note:** This script requires the [uScriptExtended](https://github.com/MolyiEZ/uScriptExtended/releases/tag/v1.6.8.0) module by MolyiEZ to work.
 
 ## Getting Started
@@ -36,7 +38,8 @@
     ```bash
     /uzones add flag <zoneName> <flag>
     ```
-    More about flags here.
+    More about Flags [here](https://github.com/Luis-Tanese/uZones/wiki/Flags).
+    More about Commands [here](https://github.com/Luis-Tanese/uZones/wiki/Commands).
 
 ## Functionality
 
